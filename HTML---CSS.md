@@ -32,9 +32,7 @@ Developing a personal webpage using plan HTML and CSS
 - CSS animations
 - Responsiveness
 
-![image1](../../assets/imagesfrontweek1/miguelsimage1.png)
-![image2](../../assets/imagesfrontweek1/miguelsimage2.png)
-![image3](../../assets/imagesfrontweek1/miguelsimage3.png)
+The result can be checked at: https://miguelliar.github.io/Miguel_experimental_website
 
 ### Carmen's exercise (https://github.com/carmen279/Carmens_experimental_website)
 **Author** [Carmen Rendueles](https://github.com/carmen279)
@@ -42,7 +40,5 @@ Developing a personal webpage using plan HTML and CSS
 - CSS styling and using grid layout
 - CSS animations and tricks
 - Responsiveness
-  
-![image4](../../assets/imagesfrontweek1/carmensimage1.png)
-![image5](../../assets/imagesfrontweek1/carmensimage2.png)
-![image6](../../assets/imagesfrontweek1/carmensimage3.png)
+
+The result can be checked at: https://carmen279.github.io/Carmens_experimental_website
