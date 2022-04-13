@@ -6,5 +6,6 @@
 > > 3. [[Vue introduction]] <br>
 > > 4. [[Jest unitary testing]] <br>
 > 2. [[Search path progress]] <br>
+> > 3. [[Indexing]] <br>
 > 3. [[Data path progress]] <br>
 
