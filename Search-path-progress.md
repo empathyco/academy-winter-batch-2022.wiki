@@ -1,4 +1,4 @@
-Welcome to the Search section!
+Welcome to the Search section! 👺 
 
 Below you can find our weekly tasks, feel free to take a look 👩‍💻 🐞 
 
