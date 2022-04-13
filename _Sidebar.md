@@ -9,4 +9,5 @@
 > > 1. [[Settling Down]] <br>
 > > 3. [[Indexing]] <br>
 > 3. [[Data path progress]] <br>
+>> 1. [[Week 2 Google Courses]] <br>
 
