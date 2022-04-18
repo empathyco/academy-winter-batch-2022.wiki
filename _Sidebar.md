@@ -7,7 +7,7 @@
 > > 4. [[Jest unitary testing]] <br>
 > 2. [[Search path progress]] <br>
 > > 1. [[Settling Down]] <br>
-> > 2. [[Elasticsearch basics]] <br>
+> > 2. [[ElasticSearch Basics]] <br>
 > > 3. [[Indexing]] <br>
 > 3. [[Data path progress]] <br>
 >> 1. [[Week 1 Introduction]] <br>
