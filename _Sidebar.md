@@ -2,7 +2,7 @@
 1. ## [[Home]] <br>
 > 1. ### [[Frontend path progress]] <br>
 > > 1. #### [[HTML + CSS]] <br>
-> > 2. #### [[Javascript + Typescript]] <br>
+> > 2. #### [[JavaScript + TypeScript]] <br>
 > > 3. #### [[Vue introduction]] <br>
 > > 4. #### [[Jest unitary testing]] <br>
 > 2. ### [[Search path progress]] <br>
