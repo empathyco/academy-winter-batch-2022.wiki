@@ -12,3 +12,7 @@ To keep updated of our weekly progress you can just follow the links below:
 1. [[Frontend path progress]]
 2. [[Search path progress]]
 3. [[Data path progress]]
+
+All of us together will work on a multidisciplinary project of which you can get some info here:
+
+[[Multidisciplinary project]]
