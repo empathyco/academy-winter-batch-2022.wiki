@@ -10,6 +10,6 @@
 > > 2. #### [[ElasticSearch basics]] <br>
 > > 3. #### [[Indexing]] <br>
 > 3. ### [[Data path progress]] <br>
->> 1. #### [[Week 1 Introduction]] <br>
->> 2. #### [[Week 2 Google Courses]] <br>
->> 3. #### [[Week 3 Backend]] <br>
+>> 1. #### [[Introduction]] <br>
+>> 2. #### [[Google Courses]] <br>
+>> 3. #### [[Backend]] <br>
