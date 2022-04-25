@@ -8,24 +8,24 @@ In case you don't know us yet, we are 8 students who are just taking off 🚀 ou
 Here is a little description of us and our progress during our Academy Program. We are a big team so.. Let's go path by path!
 
 ### Frontend path <br>
-The first and smallest path is formed by Miguel and Carmen.<br>
+The first path is formed by Miguel and Carmen. They are a smaller team than the rest, but don't underestimate them 😉 <br>
 You can check their progress here: [[Frontend path progress]]<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows_frontend.png" alt="Academy Fellows" width="300"/>
 <br><br> 
 
 ### Search path <br>
-Marcos, Daniel and Alberto are our searchers.<br>
+Marcos, Daniel and Alberto are our searchers 🔍 . There is no info you can hide from them. <br>
 You can check their progress here: [[Search path progress]]<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows_search.png" alt="Academy Fellows" width="450"/>
 <br><br> 
 
 ### Data path <br>
-Last but not least... Enrique, Rodrigo and Pablo, our Data Scientists (or Analists, but don't call them that)<br>
+Last but not least... Enrique, Rodrigo and Pablo, our Data Scientists (or Analists, but don't call them that 🙊)<br>
 You can check their progress here: [[Data path progress]]<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows_data.png" alt="Academy Fellows" width="450"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows_data.jpeg" alt="Academy Fellows" width="450"/>
 <br><br> 
 
 ## The project
