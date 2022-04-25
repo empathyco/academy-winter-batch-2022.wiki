@@ -14,5 +14,5 @@
 >> 1. #### [[Introduction]] <br>
 >> 2. #### [[Google Courses]] <br>
 >> 3. #### [[Backend]] <br>
->> 3. #### [[Week 5 Python]] <br>
+>> 3. #### [[Python]] <br>
 > 4. ### [[Multidisciplinary project]] <br>
