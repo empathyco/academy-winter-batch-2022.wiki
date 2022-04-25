@@ -1,4 +1,4 @@
-# Our group, multidisciplinary project
+# Our group multidisciplinary project
 
 ## Introduction
 
