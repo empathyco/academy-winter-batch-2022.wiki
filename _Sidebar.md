@@ -13,4 +13,6 @@
 >> 1. #### [[Introduction]] <br>
 >> 2. #### [[Google Courses]] <br>
 >> 3. #### [[Backend]] <br>
+>> 4. #### [["Empty at the moment"]] <br>
+>> 5. #### [[Python]] <br>
 > 4. ### [[Multidisciplinary project]] <br>
