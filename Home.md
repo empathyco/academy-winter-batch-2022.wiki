@@ -14,23 +14,19 @@ You can check their progress here: [[Frontend path progress]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows_frontend.png" alt="Academy Fellows" width="300"/>
 <br><br> 
 
+### Search path <br>
+Marcos, Daniel and Alberto are our searchers.<br>
+You can check their progress here: [[Search path progress]]<br>
 
-- Marcos, Daniel and Alberto in the Search path <br>
-- Enrique, Rodrigo and Pablo in the Data path. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows_search.png" alt="Academy Fellows" width="450"/>
+<br><br> 
 
-You can see us here 😄 
+### Data path <br>
+Last but not least... Enrique, Rodrigo and Pablo, our Data Scientists (or Analists, but don't call them that)<br>
+You can check their progress here: [[Data path progress]]<br>
 
-<img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows.jpeg" alt="Academy Fellows" width="500"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows_data.png" alt="Academy Fellows" width="450"/>
+<br><br> 
 
-
- 
-
-To keep updated of our weekly progress you can just follow the links below:
-
-1. 
-2. [[Search path progress]]
-3. [[Data path progress]]
-
-All of us together will work on a multidisciplinary project of which you can get some info here:
-
-1. [[Multidisciplinary project]
+## The project
+All of us together will work on a multidisciplinary project of which you can get some info here: [[Multidisciplinary project]]
