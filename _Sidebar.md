@@ -5,6 +5,7 @@
 > > 2. #### [[JavaScript + TypeScript]] <br>
 > > 3. #### [[Vue introduction]] <br>
 > > 4. #### [[Jest unitary testing]] <br>
+> > 5. #### [[TypeScript practice]] <br>
 > 2. ### [[Search path progress]] <br>
 > > 1. #### [[Settling Down]] <br>
 > > 2. #### [[ElasticSearch basics]] <br>
