@@ -5,7 +5,13 @@ In case you don't know us yet, we are 8 students who are just taking off 🚀 ou
 - Marcos, Daniel and Alberto in the Search path <br>
 - Enrique, Rodrigo and Pablo in the Data path. <br>
 
-You can see us in the office 🏠 in Gijón from time to time so be welcome to come talk to us or share a coffee ☕ all together 
+You can see us here 😄 
+
+<img src="https://github.com/empathyco/academy-winter-batch-2022/blob/main/assets/academy_fellows.jpeg" alt="Academy Fellows" width="500"/>
+
+
+
+You can also visit us in the office 🏠 in Gijón from time to time so be welcome to come talk to us or share a coffee ☕ all together 
 
 To keep updated of our weekly progress you can just follow the links below:
 
