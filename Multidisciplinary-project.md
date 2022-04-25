@@ -4,7 +4,7 @@
 
 During the next months and guided by [Empathy.co](https://empathy.co/)'s values, this batch aims to collaborate with [JaimeObregon/subvenciones](https://github.com/JaimeObregon/subvenciones) project.
 
-## The objective
+## The objectives
 
 1. Engage the dataset in our search engine, being fast, reliable and easy to use.
 2. Create an amazing webpage.
