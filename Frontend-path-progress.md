@@ -1,5 +1,7 @@
 Welcome to the Frontend section!
 
+Carmen and Miguel here 🙋🏼‍♀️🙋🏼‍♂️<br>
+We are here to learn to do amazing web content with a great user experience. Let's see how far we can get!<br><br>
 Or weekly progress will be listed below, in case you wanna take a look :eyes:
 
 Week 1: [[HTML + CSS]] <br>
