@@ -15,4 +15,4 @@ To keep updated of our weekly progress you can just follow the links below:
 
 All of us together will work on a multidisciplinary project of which you can get some info here:
 
-[[Multidisciplinary project]]
+1. [[Multidisciplinary project]]
