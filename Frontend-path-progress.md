@@ -9,3 +9,4 @@ Week 2: [[JavaScript + TypeScript]] <br>
 Week 3: [[Vue introduction]] <br>
 Week 4: [[Jest unitary testing]] <br>
 Week 5: [[TypeScript practice]] <br>
+Week 6: [[VueX]] <br>
