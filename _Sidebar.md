@@ -8,7 +8,7 @@
 > > 5. #### [[TypeScript practice]] <br>
 > > 6. #### [[VueX]] <br>
 > > 7. #### [[Vue in depth]] <br>
-> > 8. #### [[Accesibility]] <br>
+> > 8. #### [[Accessibility]] <br>
 > 2. ### [[Search path progress]] <br>
 > > 1. #### [[Settling Down]] <br>
 > > 2. #### [[ElasticSearch basics]] <br>
