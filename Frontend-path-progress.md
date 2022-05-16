@@ -10,3 +10,5 @@ Week 3: [[Vue introduction]] <br>
 Week 4: [[Jest unitary testing]] <br>
 Week 5: [[TypeScript practice]] <br>
 Week 6: [[VueX]] <br>
+Week 7: [[Vue in depth]] <br>
+Week 8: [[Accesibility]] <br>
