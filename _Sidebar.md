@@ -14,6 +14,7 @@
 > > 2. #### [[ElasticSearch basics]] <br>
 > > 3. #### [[Indexing]] <br>
 > > 4. #### [[Getting better at indexing]] <br>
+> > 5. #### [[Indexing, but faster]] <br>
 > 3. ### [[Data path progress]] <br>
 >> 1. #### [[Introduction]] <br>
 >> 2. #### [[Google Courses]] <br>
