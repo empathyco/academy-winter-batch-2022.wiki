@@ -1,5 +1,5 @@
 # Accessibility
-Front open session started this week with a first class about accessibility. In parallel, the IMBd grows very fast. 
+Front open session started this week with a first class about accessibility. In parallel, the IMDb project grows very fast. 
 ## Accessibility open session
 ### Learning to make web pages accesible to everyone.
 
