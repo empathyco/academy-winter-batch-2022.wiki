@@ -8,3 +8,4 @@ Week 2: [[Google Courses]] <br>
 Week 3: [[Backend]] <br>
 Week 4: [[Metrics]] <br>
 Week 5: [[Python]] <br>
+Week 8: [[IMDb & Module 7]] <br>
