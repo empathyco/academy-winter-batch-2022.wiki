@@ -21,4 +21,5 @@
 >> 3. #### [[Backend]] <br>
 >> 4. #### [[Metrics]] <br>
 >> 5. #### [[Python]] <br>
+>> 5. #### [[IMDb & Module 7]] <br>
 > 4. ### [[Multidisciplinary project]] <br>
