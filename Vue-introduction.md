@@ -4,7 +4,7 @@ We went through an introduction of the framework Vue, where we learned the basic
 ## Vue Class (part 1)
 ### Introduction to basics
 
-*28-03-2022*
+*04-04-2022*
 
 | **Path Owner** | **Content Deliverer** | 
 | --- | --- | 
@@ -25,7 +25,7 @@ We went through an introduction of the framework Vue, where we learned the basic
 ## Vue class (part 2)
 ### More in depth (but not too much) 
 
-*31-03-2022*
+*06-04-2022*
 
 
 | **Path Owner** | **Content Deliverer** | 
