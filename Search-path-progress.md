@@ -8,3 +8,5 @@ Week 2: [[ElasticSearch basics]] <br>
 Week 3: [[Indexing]] <br>
 Week 4: [[Getting better at indexing]] <br>
 Week 5: [[Indexing, but faster]] <br>
+Week 6: [[Do not forget about relevancy]] <br>
+Week 7: [[Relevancy 2. Seeking for the best query]] <br>
