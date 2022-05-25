@@ -1,6 +1,3 @@
-## WEEK 1
-
-
 # Welcome Week
 In this week, Eva introduced us to analytical metrics, terms and processes, giving us a first view of this everyday topics.
 
