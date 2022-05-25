@@ -1,4 +1,4 @@
-# WEEK 4
+# APIs and Metrics
 During this week, we learnt about the usage of the APIs (STATS API) and the metrics Empathy has, as well as an introduction to the Playboard and Elastic.
 
 ## Metrics
