@@ -1,4 +1,4 @@
-# WEEK 7
+# NQ and RT bot
 Creating a next queries & related tag bot for Empathy.co metrics.
 
 ## Bot
