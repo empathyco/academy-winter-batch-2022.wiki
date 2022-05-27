@@ -3,7 +3,7 @@ In order to put in practice the concepts taught in the previous module, Google T
 
 ## Module 2. Google Courses
 
-*01/05/2022*
+*01/04/2022*
 
 | **Path Owner** | **Content Deliverer** | 
 | --- | --- | 
@@ -33,7 +33,7 @@ In order to put in practice the concepts taught in the previous module, Google T
 
  ## Module 3. Data Architecture
 
-*04/05/2022*
+*04/04/2022*
 
 | **Path Owner** | **Content Deliverer** | 
 | --- | --- | 
