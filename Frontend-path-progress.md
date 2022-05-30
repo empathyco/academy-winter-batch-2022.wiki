@@ -12,3 +12,4 @@ Week 5: [[TypeScript practice]] <br>
 Week 6: [[VueX]] <br>
 Week 7: [[Vue in depth]] <br>
 Week 8: [[Accessibility]] <br>
+Week 9: [[Responsive]] <br>
