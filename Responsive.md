@@ -3,7 +3,7 @@ Front open session was made almost at the end of the week with a class about res
 ## Responsive Layouts open session
 ### Learning to make web pages that adapt to your device.
 
-*12-05-2022*
+*19-05-2022*
 
 <!-- (Do not change the line below!!!) -->
 | **Path Owner** | **Content Deliverer** | 
