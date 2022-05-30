@@ -10,3 +10,4 @@ Week 4: [[Metrics]] <br>
 Week 5: [[Python]] <br>
 Week 7: [[Bot]] <br>
 Week 8: [[IMDb & Module 7]] <br>
+Week 1: [[IMDb&Insights]] <br>
