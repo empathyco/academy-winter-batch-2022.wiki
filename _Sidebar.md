@@ -26,7 +26,6 @@
 >> 7. #### [[Bot]] <br>
 >> 8. #### [[IMDb & Module 7]] <br>
 >> 9. #### [[Empty]] <br>
->> 10. #### [[Empty]] <br>
->> 11. #### [[IMDb&Insights]] <br>
+>> 10. #### [[IMDb&Insights]] <br>
 
 > 4. ### [[Multidisciplinary project]] <br>
