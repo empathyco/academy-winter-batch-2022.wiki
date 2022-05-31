@@ -18,6 +18,7 @@
 > > 4. #### [[Getting better at indexing]] <br>
 > > 5. #### [[Indexing, but faster]] <br>
 > > 6. #### [[Do not forget about relevancy]] <br>
+> > 7. #### [[Relevancy 2. Seeking for the best query]] <br>
 > > 9. #### [[TSV merging last touches and hands on suggestions]] <br>
 > 3. ### [[Data path progress]] <br>
 >> 1. #### [[Introduction]] <br>
