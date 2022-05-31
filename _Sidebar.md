@@ -10,6 +10,7 @@
 > > 7. #### [[Vue in depth]] <br>
 > > 8. #### [[Accessibility]] <br>
 > > 9. #### [[Responsive]] <br>
+> > 10. #### [[Design and Animations]] <br>
 > 2. ### [[Search path progress]] <br>
 > > 1. #### [[Settling Down]] <br>
 > > 2. #### [[ElasticSearch basics]] <br>
