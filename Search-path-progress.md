@@ -12,3 +12,4 @@ Week 6: [[Do not forget about relevancy]] <br>
 Week 7: [[Relevancy 2. Seeking for the best query]] <br>
 Week 8: [[TSV cleaners and Suggestions]] <br>
 Week 9: [[TSV merging last touches and hands on suggestions]] <br>
+Week 10: [[Finishing integration]] <br>
